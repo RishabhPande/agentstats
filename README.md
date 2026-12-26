@@ -1,5 +1,7 @@
 # agentstats
 
+[![Listed on olud.ai](https://olud.ai/badge.svg)](https://olud.ai/community/agentstats.html)
+
 **Run-to-run variance, significance tests and minimum-runs planning for AI agent benchmarks**
 (SWE-bench, WebArena, OSWorld, and anything else that scores tasks as success or failure).
 
