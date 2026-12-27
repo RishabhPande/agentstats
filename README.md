@@ -65,17 +65,23 @@ in memory, while temporary pair storage no longer grows with the draw count.
 
 ## CLI
 
+The sample files in `examples/` let you run every command from a clone:
+
 ```bash
-agentstats report runs.csv
-agentstats compare runs.csv agentA agentB --level run --strata api_date
-agentstats plan pilot.csv --delta 0.02
+git clone https://github.com/RishabhPande/agentstats && cd agentstats
+pip install .
+agentstats report examples/runs.csv
+agentstats compare examples/runs.csv devstral-temp0 devstral --level run
+agentstats plan examples/pilot.csv --delta 0.02
 agentstats plan-generic --tasks 500 --delta 0.02 --flakiness 0.1
-agentstats audit leaderboard.json --sd 1.5      # audit published numbers without re-running
+agentstats audit examples/leaderboard.json --sd 1.5      # audit published numbers without re-running
 
 # audit the live SWE-bench leaderboard (pip install agentstats[swebench])
 git clone --depth 1 https://github.com/SWE-bench/experiments
 agentstats swebench-audit experiments --pass1 --top 20
 ```
+
+`runs.csv` holds five SWE-bench Verified runs of three close configurations and `pilot.csv` the first three of them. `leaderboard.json` holds the mean score of twelve configurations. All come from [ASSERT-KTH](https://huggingface.co/datasets/ASSERT-KTH/agentic-evals-artifacts) (CC-BY-4.0); `examples/make_samples.py` rebuilds them.
 
 ## The minimum-runs protocol
 
