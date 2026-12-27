@@ -19,7 +19,7 @@ from .rank import rank_distribution, tiers, flip_statistics, single_run_leaderbo
 from .variance import decompose, audit_leaderboard, rerun_stability
 from .report import report, check_protocol, PROTOCOL
 
-__version__ = "0.2.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "load", "task_stats", "run_scores", "factor_columns", "load_swebench_submissions",

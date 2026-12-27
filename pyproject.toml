@@ -3,8 +3,8 @@ requires = ["hatchling>=1.18"]
 build-backend = "hatchling.build"
 
 [project]
-name = "agentstats"
-version = "0.2.0"
+name = "agent-eval-stats"
+version = "1.0.0"
 description = "Run-to-run variance, significance tests and minimum-runs planning for AI agent benchmarks"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -21,6 +21,9 @@ dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4", "tabulate>=0.8"]
 [project.optional-dependencies]
 test = ["pytest>=7", "pyyaml>=5", "matplotlib>=3.5"]
 swebench = ["pyyaml>=5"]
+
+[project.urls]
+Repository = "https://github.com/RishabhPande/agentstats"
 
 [project.scripts]
 agentstats = "agentstats.cli:main"

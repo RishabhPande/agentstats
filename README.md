@@ -11,7 +11,7 @@ that breaks standard tests.
 
 ## What it shows
 
-![Ten repeated runs of the same 12 agent configurations on SWE-bench Verified: the top spot changes between runs](docs/leaderboard_uncertainty.png)
+![Ten repeated runs of the same 12 agent configurations on SWE-bench Verified: the top spot changes between runs](https://raw.githubusercontent.com/RishabhPande/agentstats/main/docs/leaderboard_uncertainty.png)
 
 Real data: 12 configurations x 10 runs on SWE-bench Verified, from
 [ASSERT-KTH](https://huggingface.co/datasets/ASSERT-KTH/agentic-evals-artifacts) (CC-BY-4.0). "Repeated" means the same configurations, tasks and settings, run again; outcomes differ run to run. The two leaders sit in
@@ -21,11 +21,11 @@ Regenerate with `python examples/leaderboard_uncertainty.py` (needs `matplotlib`
 ## Install
 
 ```bash
-pip install "agentstats @ git+https://github.com/RishabhPande/agentstats.git"             # core
-pip install "agentstats[swebench] @ git+https://github.com/RishabhPande/agentstats.git"   # + SWE-bench leaderboard loader
+pip install agent-eval-stats                # core
+pip install "agent-eval-stats[swebench]"    # + SWE-bench leaderboard loader
 ```
 
-`agentstats` is not on PyPI: the `agentstats` name there belongs to an unrelated package. Install from this repo.
+The PyPI name is `agent-eval-stats`; you still `import agentstats`. The `agentstats` package on PyPI is unrelated, so don't install both in one environment.
 
 ## Input: a run table
 
@@ -78,7 +78,7 @@ agentstats plan examples/pilot.csv --delta 0.02
 agentstats plan-generic --tasks 500 --delta 0.02 --flakiness 0.1
 agentstats audit examples/leaderboard.json --sd 1.5      # audit published numbers without re-running
 
-# audit the live SWE-bench leaderboard (pip install agentstats[swebench])
+# audit the live SWE-bench leaderboard (pip install agent-eval-stats[swebench])
 git clone --depth 1 https://github.com/SWE-bench/experiments
 agentstats swebench-audit experiments --pass1 --top 20
 ```
@@ -116,7 +116,7 @@ the same formula; an unattainable population gap still returns infinity.
 
 ## Reproducing the paper
 
-See [`reproduce/`](reproduce/README.md).
+See [`reproduce/`](https://github.com/RishabhPande/agentstats/blob/main/reproduce/README.md).
 
 ## Citation
 
