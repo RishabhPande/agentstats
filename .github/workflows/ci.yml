@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - name: Install straight from this commit, as the README says
+      - name: Install straight from this commit
         run: |
-          pip install "agentstats @ git+https://github.com/${{ github.repository }}.git@${{ github.sha }}"
+          pip install "agent-eval-stats @ git+https://github.com/${{ github.repository }}.git@${{ github.sha }}"
           agentstats --help
