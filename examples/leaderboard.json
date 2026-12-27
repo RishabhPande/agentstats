@@ -1,0 +1,14 @@
+{
+  "nano-agent-mistral_devstral-2512__temp0": 63.82,
+  "nano-agent-mistral_devstral-2512": 63.54,
+  "r2e-gym-mistral_devstral-2512__temp0": 35.36,
+  "r2e-gym-mistral_devstral-2512": 34.94,
+  "r2e-gym-agentica-org__DeepSWE-preview": 34.5,
+  "nano-agent-agentica-org_DeepSWE-Preview": 31.38,
+  "r2e-gym-Qwen_Qwen3-32B": 23.9,
+  "r2e-gym-Qwen_Qwen3-32B__temp0": 22.32,
+  "nano-agent-agentica-org_DeepSWE-Preview__temp0": 20.36,
+  "r2e-gym-agentica-org__DeepSWE-preview__temp0": 19.16,
+  "nano-agent-Qwen_Qwen3-32B": 16.38,
+  "nano-agent-Qwen_Qwen3-32B-temp0": 16.36
+}
